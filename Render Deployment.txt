@@ -1,0 +1,67 @@
+https://render.com
+
+Project structure
+Create a folder named GradioAiApp.
+GradioAiApp/
+│
+├── main.py
+├── requirements.txt
+├── .python-version
+├── .gitignore
+├── .env
+└── README.md
+
+File	Purpose
+main.py-> Gradio UI and LangChain logic
+requirements.txt->Python dependencies
+.python-version->Python version
+.gitignore->Prevents uploading secrets
+.env->Local API key
+README.md->Project documentation
+
+Test the application locally: Open Terminal in your project directory.
+python main.py
+
+Upload the project to GitHub
+Create a new GitHub repositoryRepository name: GradioAiApp
+Your GitHub repository should contain:
+GradioAiApp
+    |
+    |-- main.py
+    |-- requirements.txt
+    |-- .python-version
+    |-- .gitignore
+    |-- README.md
+
+Check: .env must not appear in your GitHub repository.
+
+
+Configure Render
+Open: Render DashboardFollow these steps:
+1. Click New +.
+2. Select Web Service.
+3. Connect GitHub.
+4. Select gradio-groq-app.
+5. Configure the following settings.
+
+Render configuration
+Name: GradioAiApp
+Language: Python 3
+Branch: main
+Region: Singapore
+Build Command: pip install -r requirements.txt
+
+Start Command
+python main.py
+
+Instance Type
+Free, if available and suitable for your usage.
+
+Add Groq API key to Render
+This is a very important step.
+In your Render service:
+1. Open Environment.
+2. Click Add Environment Variable.
+3. Enter:
+Key	Value
+GROQ_API_KEY	Your actual Groq API key
